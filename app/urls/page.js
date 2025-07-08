@@ -27,7 +27,7 @@ const Page = () => {
   const [loading, setloading] = useState(false)
   async function getob() {
     setloading(true)
-    let res = await fetch(`${process.env.NEXT_PUBLIC_HOST}api/get`)
+    let res = await fetch(`${process.env.NEXT_PUBLIC_HOST}/api/get`)
     let a = await res.json()
     seturlob(a)
     setloading(false)
