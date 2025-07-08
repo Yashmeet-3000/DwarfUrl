@@ -13,7 +13,7 @@ const Nana = Nanum_Gothic({
 });
 
 
-const page = () => {
+const Page = () => {
   const [lurl, setlurl] = useState("")
   const [shorturl, setshorturl] = useState("")
   const [isurl, setisurl] = useState("")
@@ -149,4 +149,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page

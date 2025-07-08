@@ -22,7 +22,7 @@ const LG = Suravaram({
 });
 
 
-const page = () => {
+const Page = () => {
   const [urlob, seturlob] = useState([])
   const [loading, setloading] = useState(false)
   async function getob() {
@@ -174,4 +174,4 @@ const page = () => {
   )
 }
 
-export default page
+export default Page
