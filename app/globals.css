@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.f{
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+@layer utilities {
+  @keyframes loadingBar {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% { 
+      transform: translateX(100%);
+    }
+  }
+
+  .animate-loadingBar {
+    animation: loadingBar 1s linear infinite;
+    width: 100%;
+  }
+}
