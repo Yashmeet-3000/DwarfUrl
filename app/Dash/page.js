@@ -98,7 +98,7 @@ const Page = () => {
         theme="colored"
 
       />
-      <div className="min-h-screen w-full relative ">
+      <div className="min-h-[120vh] w-full relative ">
         <div className="w-full h-full z-0 inset-0 absolute">
           <Image
             src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png"
@@ -128,10 +128,10 @@ const Page = () => {
 
           </div>
           {isurl && (
-            <div className="bg-[#da71dc] flex w-3/10 justify-between rounded-2xl p-3">
+            <div className="bg-[#da71dc] h-15 md:h-fit flex lg:w-1/2 md:w-3/4 w-fit xl:w-3/10 items-center justify-normal space-x-1  md:justify-between rounded-2xl p-3">
 
-              <Link className={`active:text-white font-bold ${Nana.className}`} href={isurl} target="_blank" ><code>{isurl}</code></Link>
-              <span onClick={() => { copy(isurl) }} className=" material-symbols-outlined text-[24px] active:cursor-pointer hover:cursor-pointer active:text-white text-black  transition-all duration-150 active:scale-90 ">content_copy</span>
+              <Link className={`active:text-white font-bold text-[15px] md:text-[24px] ${Nana.className}`} href={isurl} target="_blank" ><code>{isurl}</code></Link>
+              <span onClick={() => { copy(isurl) }} className=" material-symbols-outlined text-[15px] md:text-[24px] active:cursor-pointer hover:cursor-pointer active:text-white text-black  transition-all duration-150 active:scale-90 ">content_copy</span>
 
 
             </div>
