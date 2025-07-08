@@ -43,7 +43,7 @@ export default function Home() {
           </div>
           <div className="flex flex-col p-3 md:flex-row md:justify-center  w-full md:w-[75vw] md:gap-y-1.5 gap-y-5 md:space-x-10 pt-24 items-center md:mx-auto ">
             <p className={`text-[#ffffff] font-bold ${Pop.className} text-[18px] md:text-[20px] lg:text-[25px] xl:text-[30px] 2xl:text-[35px] text-center md:text-left`}>
-              The simplest and smartest way to shorten, manage, and share your links. Whether you're sharing on social media, in emails, or in your bio — make your URLs clean and trackable.
+              The simplest and smartest way to shorten, manage, and share your links. Whether you are sharing on social media, in emails, or in your bio — make your URLs clean and trackable.
             </p>
             <Image alt="url-picture" src={"/what-is-a-url.jpg"} width={400} height={200}/>
           
