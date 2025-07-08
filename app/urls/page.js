@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import { Poppins, Alfa_Slab_One, Suravaram } from "next/font/google";
 import Link from 'next/link';
 import { ToastContainer, toast } from 'react-toastify';
-
+import Image from 'next/image';
 
 const Pop = Poppins({
   variable: "--Poppins",
@@ -89,7 +89,12 @@ const Page = () => {
       />
       <div className="w-full  min-h-screen relative ">
         <div className="w-full h-full z-0 inset-0 absolute">
-          <img className="h-full w-full object-cover" src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png" alt="" />
+          <Image
+            src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png"
+            alt="Background"
+            fill
+            style={{ objectFit: "cover" }} />
+
         </div>
         <div className="flex w-full justify-center items-center absolute z-100 ">
           {(loading) && (

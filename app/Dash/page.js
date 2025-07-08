@@ -4,6 +4,7 @@ import React from 'react'
 import { Nanum_Gothic } from 'next/font/google'
 import Link from 'next/link';
 import { ToastContainer, toast } from 'react-toastify';
+import Image from 'next/image';
 
 
 const Nana = Nanum_Gothic({
@@ -99,7 +100,12 @@ const Page = () => {
       />
       <div className="min-h-screen w-full relative ">
         <div className="w-full h-full z-0 inset-0 absolute">
-          <img className="h-full w-full object-cover" src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png" alt="" />
+          <Image
+            src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png"
+            alt="Background"
+            fill
+            style={{ objectFit: "cover" }} />
+
         </div>
         <div className="flex items-center w-full gap-y-[100px] z-10 absolute flex-col h-full justify-center">
           <div className="flex flex-col lg:flex-row  space-y-6  justify-center lg:space-x-9 items-center p-6 mt-[100px]  w-full ">
