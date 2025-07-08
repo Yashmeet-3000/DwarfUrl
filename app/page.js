@@ -32,7 +32,7 @@ export default function Home() {
 
       </Head>
 
-      <div className=" w-full min-h-screen relative   ">
+      <div className=" w-full min-h-[125vh] relative   ">
         <div className="w-full h-full z-0 inset-0 absolute">
           <img className="h-full w-full object-cover" src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png" alt="" />
         </div>
@@ -42,12 +42,11 @@ export default function Home() {
             <div className="flex items-baseline  "><span className={`text-[30px] font-bold ${Alfa.className} text-[#2e2e72] `}>DWARF</span><span className="md:text-6xl text-[30px] font-bold">\\</span><span className="md:text-6xl text-[30px] text-[#2e2e72] font-bold">url</span><span className="md:text-6xl text-[30px ]">..</span></div>
           </div>
           <div className="flex flex-col p-3 md:flex-row md:justify-center  w-full md:w-[75vw] md:gap-y-1.5 gap-y-5 md:space-x-10 pt-24 items-center md:mx-auto ">
-            <p className={`text-[#ffffff] font-bold ${Pop.className} text-[18px]  `}>
+            <p className={`text-[#ffffff] font-bold ${Pop.className} text-[18px] md:text-[20px] lg:text-[25px] xl:text-[30px] 2xl:text-[35px] text-center md:text-left`}>
               The simplest and smartest way to shorten, manage, and share your links. Whether you're sharing on social media, in emails, or in your bio — make your URLs clean and trackable.
             </p>
-            <Image alt="url-picture" src={"/what-is-a-url.jpg"} width={400} height={200} >
-            </Image>
-
+            <Image alt="url-picture" src={"/what-is-a-url.jpg"} width={400} height={200}/>
+          
 
           </div>
           <div className="flex justify-center w-full pt-24 px-3">
