@@ -13,7 +13,6 @@ const Navbar = () => {
         <ul className="list-none flex space-x-4 lg:space-x-20 font-semibold items-center ">
             <Link className="hover:cursor-pointer hover:text-[white] font-medium  transition-all duration-150 hover:font-bold active:font-bold  active:scale-90" href="/"><li className="text-[18px] lg:text-2xl">Home</li></Link>
             <Link className="hover:cursor-pointer hover:text-[white] font-medium transition-all duration-150 hover:font-bold active:font-bold active:scale-90" href="/Dash"><li className="text-[18px] lg:text-2xl">Dash</li></Link>
-            <Link className="hover:cursor-pointer hover:text-[white] font-medium  transition-all duration-150 hover:font-bold active:font-bold active:scale-90" href="/urls"><li className="text-[15px] lg:text-2xl">Your Urls</li></Link>
         
         </ul>
             
