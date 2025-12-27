@@ -31,7 +31,7 @@ export default function RootLayout({ children }) {
      
 
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased w-screen`}
+        className={`${geistSans.variable} ${geistMono.variable}  antialiased overflow-x-hidden w-screen`}
       >
         <Navbar/>
         {children}

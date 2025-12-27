@@ -128,16 +128,23 @@ const Page = () => {
 
           </div>
           {isurl && (
-            <div className="bg-[#da71dc] h-15 md:h-fit flex lg:w-1/2 md:w-3/4 w-fit xl:w-3/10 items-center justify-normal space-x-1  md:justify-between rounded-2xl p-3">
-
-              <Link className={`active:text-white font-bold text-[15px] md:text-[24px] ${Nana.className}`} href={isurl} target="_blank" ><code>{isurl}</code></Link>
-              <span onClick={() => { copy(isurl) }} className=" material-symbols-outlined text-[15px] md:text-[24px] active:cursor-pointer hover:cursor-pointer active:text-white text-black  transition-all duration-150 active:scale-90 ">content_copy</span>
-
-
-            </div>
-
-
-          )}
+  <div className="bg-[#da71dc] h-auto min-h-[60px] flex lg:w-1/2 md:w-3/4 w-full items-center justify-between rounded-2xl p-3 gap-2">
+    <Link 
+      className={`active:text-white font-bold text-[15px] md:text-[24px] ${Nana.className} break-all flex-1`} 
+      href={isurl} 
+      target="_blank" 
+    >
+      <code>{isurl}</code>
+    </Link>
+    <span 
+      onClick={() => { copy(isurl) }} 
+      className="material-symbols-outlined text-[15px] md:text-[24px] cursor-pointer active:text-white text-black transition-all duration-150 active:scale-90 flex-shrink-0"
+    >
+      content_copy
+    </span>
+  </div>
+)}
+       
           <button onClick={urlgen} disabled={(lurl.length < 1 && shorturl.length < 1)} className="flex items-center py-5 px-10 space-x-2 justify-center w-fit rounded-3xl bg-[#da71dc] hover:cursor-pointer  font-medium text-[18px] transition-all duration-150 hover:font-bold active:font-bold active:scale-90">
             <span className="font-bold text-[24px]">Generate</span>
             <span className="material-symbols-outlined text-[24px] text-black ">add_link</span>

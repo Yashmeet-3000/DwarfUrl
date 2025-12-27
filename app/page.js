@@ -38,6 +38,7 @@ export default function Home() {
             src="https://4kwallpapers.com/images/wallpapers/gta-6-teaser-3840x2160-13559.png"
             alt="Background"
             fill
+            priority
             style={{ objectFit: "cover" }}/>
           
 
